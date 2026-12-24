@@ -120,6 +120,15 @@ sources:
     relationship: background
     author_endorsement: not-contacted
     note: "Introduces the distance and its formulation on the cone, which Challenge.lean uses as the definition."
+related_formalizations:
+  - id: "https://github.com/artnoage/lean_for_optimal_transport/tree/128cbfbc26be46b3c36e93833df72b314ab28ce2"
+    relationship: "builds-on"
+    note: >-
+      Upstream development of the library, by the same author. This submission contains unchanged copies of the 555
+      modules that the seven selected theorems use (CurvatureSign 175, EVIPaper 268, GradientFlows 105, MetricFlows 7),
+      taken from commit 128cbfbc26be46b3c36e93833df72b314ab28ce2 (branch palomar-splitting) of that repository. Apart from
+      README.md, the preflight workflow and this entry, every file is identical to that commit.
+
 status:
   scope: >-
     Every statement in Challenge.lean is proved. The statements select main results of the paper. The library also proves
